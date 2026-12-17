@@ -1,26 +1,26 @@
 # Nexus Assist
 
-Chatbot criado no GPTMaker para tirar dúvidas de alunos de programação, tecnologia e inteligência artificial da escola fictícia Nexus. As respostas são didáticas e objetivas, com explicações passo a passo e encaminhamento para um professor quando o assunto foge do que o agente domina.
+Chatbot built in GPTMaker to answer questions from programming, technology and artificial intelligence students at the fictional school Nexus. Answers are didactic and to the point, with step by step explanations, and the agent sends the student to a teacher when the subject is outside what the agent knows.
 
-Projeto acadêmico: a escola Nexus é fictícia e serve apenas de cenário para o relatório.
+Academic project. The school Nexus is fictional and only works as the setting for the report.
 
 ## Status
 
-Desativado temporariamente por falta de créditos na plataforma GPTMaker.
+Temporarily offline because the GPTMaker platform ran out of credits.
 
-## O que foi configurado
+## What was configured
 
-- **Personalidade e tom:** atendimento moderno, educado e amigável, voltado a estudantes iniciantes e intermediários.
-- **Treinamento:** base de regras de comportamento escrita em texto, com respostas objetivas, linguagem simples e explicações passo a passo.
-- **Fallback:** quando não sabe responder, o agente indica procurar o professor ou o suporte humano.
-- **Integração:** widget incorporado por iframe em uma página pública de testes no Google Sites.
+- **Personality and tone:** modern, polite and friendly service aimed at beginner and intermediate students.
+- **Training:** a written set of behavior rules, with objective answers, simple language and step by step explanations.
+- **Fallback:** when it does not know how to answer, the agent points to the teacher or human support.
+- **Integration:** widget embedded through an iframe in a public test page on Google Sites.
 
-## Conteúdo do repositório
+## Repository contents
 
-| Arquivo | Descrição |
+| File | Description |
 |---|---|
-| `relatorio-chatbot-nexus.pdf` | Relatório de criação e configuração: identificação do projeto, objetivo, configurações, capturas de tela, melhorias identificadas nos testes, integração com o código de incorporação e conclusão |
+| `relatorio-chatbot-nexus.pdf` | Creation and configuration report: project identification, goal, settings, screenshots, improvements found during testing, the integration with the embed code and the conclusion |
 
 ## Links
 
-- Página de testes no Google Sites: https://sites.google.com/view/nexus-assist/início
+- Test page on Google Sites: https://sites.google.com/view/nexus-assist/início
