@@ -1,4 +1,4 @@
-# Nexus Assist — chatbot de suporte educacional
+# Nexus Assist
 
 Chatbot criado no GPTMaker para tirar dúvidas de alunos de programação, tecnologia e inteligência artificial da escola fictícia Nexus. As respostas são didáticas e objetivas, com explicações passo a passo e encaminhamento para um professor quando o assunto foge do que o agente domina.
 
