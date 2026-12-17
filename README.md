@@ -8,6 +8,10 @@ Academic project. The school Nexus is fictional and only works as the setting fo
 
 Temporarily offline because the GPTMaker platform ran out of credits.
 
+![Test page published on Google Sites](docs/test-page.png)
+
+The page carries the school banner, the button that opens the widget and the short description of what the assistant does. With the platform out of credits this is what the page shows today, the conversation itself is in the screenshots of the report.
+
 ## What was configured
 
 - **Personality and tone:** modern, polite and friendly service aimed at beginner and intermediate students.
@@ -20,6 +24,7 @@ Temporarily offline because the GPTMaker platform ran out of credits.
 | File | Description |
 |---|---|
 | `relatorio-chatbot-nexus.pdf` | Creation and configuration report: project identification, goal, settings, screenshots, improvements found during testing, the integration with the embed code and the conclusion |
+| `docs/test-page.png` | Screenshot of the public test page on Google Sites |
 
 ## Links
 
